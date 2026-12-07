@@ -1,11 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useRef, useState } from "react";
 import {
-  Activity, ArrowDownToLine, ArrowUpRight, AudioLines, Bell, Check,
-  ChevronDown, CircleHelp, Clapperboard, Clock3, CloudUpload, Command,
-  Download, Film, FolderOpen, Gauge, Instagram, Layers3, Link2, ListVideo,
-  Menu, MessageSquareText, MoreHorizontal, Play, Plus, Radio, Search,
-  Settings2, Sparkles, Subtitles, Upload, Video, WandSparkles, X, Youtube,
+  Activity, ArrowUpRight, AudioLines, Bell, Check, ChevronDown, CircleHelp,
+  Clapperboard, Clock3, CloudUpload, Film, Layers3, Link2, ListVideo, Menu,
+  MessageSquareText, MoreHorizontal, Plus, Radio, Search, Settings2, Sparkles,
+  Subtitles, Upload, Video, WandSparkles, X, Youtube,
 } from "lucide-react";
 
 type Section = "overview" | "create" | "live" | "library" | "publishing";
